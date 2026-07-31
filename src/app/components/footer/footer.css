@@ -1,0 +1,16 @@
+.footer {
+    padding: 10px;
+    text-align: center;
+    color: #94a3b8;
+    background-color: rgb(6, 2, 2);
+    border-top: 1px solid rgba(14, 14, 14, 0.616);
+}
+
+.footer h3 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.footer p {
+    margin-top: 2px;
+}

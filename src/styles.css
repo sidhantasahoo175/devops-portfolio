@@ -1,1 +1,59 @@
 /* You can add global styles to this file, and also import other style files */
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background:
+        radial-gradient(circle at top, #2563eb33, transparent 35%),
+        linear-gradient(135deg, #08111f, #13203d, #1d4ed8);
+
+    color: white;
+
+    overflow-x: hidden;
+}
+
+@media(max-width:768px) {
+
+    .stack-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .pipeline {
+
+        flex-direction: column;
+
+    }
+
+    .hero h1 {
+
+        font-size: 55px;
+
+    }
+
+    .hero p {
+
+        width: 100%;
+
+        font-size: 18px;
+
+    }
+
+    .nav-links {
+
+        gap: 18px;
+
+    }
+
+}

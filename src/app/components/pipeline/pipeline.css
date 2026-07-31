@@ -1,0 +1,38 @@
+.pipeline-section {
+    padding: 100px 80px;
+    background: linear-gradient(135deg, #13203d, #2453b3);
+    text-align: center;
+    color: white;
+}
+
+.pipeline-section h2 {
+    font-size: 48px;
+    margin-bottom: 60px;
+}
+
+.pipeline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.step {
+    padding: 18px 40px;
+    border-radius: 40px;
+    border: 1px solid rgba(255, 255, 255, .25);
+    background: rgba(255, 255, 255, .08);
+    backdrop-filter: blur(10px);
+    transition: .3s;
+}
+
+.step:hover {
+    background: #3b82f6;
+    transform: translateY(-5px);
+}
+
+.pipeline span {
+    font-size: 28px;
+    color: #9ec5ff;
+}

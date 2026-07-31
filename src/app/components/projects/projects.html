@@ -1,0 +1,40 @@
+<section id="projects" class="projects">
+
+    <h2>Deployment Workflow</h2>
+
+    <div class="terminal">
+
+        <pre><code>
+git clone https://github.com/yourusername/devops-portfolio.git
+
+cd devops-portfolio
+
+npm install
+
+ng build
+
+aws s3 sync dist/devops-portfolio/browser s3://your-bucket-name
+
+Website Successfully Deployed 🚀
+</code></pre>
+
+    </div>
+
+    <h2 class="project-title">Featured Project</h2>
+
+    <div class="project-card">
+
+        <h3>DevOps Portfolio Website</h3>
+
+        <p>
+            Developed a responsive Angular portfolio and deployed it
+            to AWS S3 using Static Website Hosting. The project
+            demonstrates cloud deployment, version control with Git,
+            and modern frontend development using Angular.
+        </p>
+
+        <button>Live Demo</button>
+
+    </div>
+
+</section>
